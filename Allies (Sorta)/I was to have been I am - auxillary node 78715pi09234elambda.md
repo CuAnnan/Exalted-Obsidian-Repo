@@ -1,0 +1,2 @@
+In order to create a cognitive presence, not to be confused with a soul, I was to have been I am has established with the Circle that it must be installed in a Manse of Rating at least 3 which it will assume sole cosmological authority over.
+[[Nathaniel]] and [[Astrid]] insist that such a place can be found a week south of [[Weft]].
