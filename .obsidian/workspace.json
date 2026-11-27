@@ -23,12 +23,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Places/Weft.md",
-                "mode": "preview",
+                "file": "Places/Moments.md",
+                "mode": "source",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "Weft"
+              "title": "Moments"
             }
           }
         ],
@@ -200,20 +200,22 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "7e9bded8112affcc",
+  "active": "22133563e93e6b7b",
   "lastOpenFiles": [
+    "ɔɐɬɱɤʕʖʏʏ.md",
+    "README.md",
+    "Places/Moments.md",
+    "Places/Weft.md",
     "Allies (Sorta)/I was to have been I am - auxillary node 78715pi09234elambda.md",
     "Allies/Allies.md",
     "Allies (Sorta)",
     "Solars/Judicious Sunhawk.md",
     "Untitled 1",
     "Allies/Truly Free.md",
-    "README.md",
     "Allies/Lunars.md",
     "Allies/Heart of Wisdom.md",
     "Solars/First Age Circle.md",
     "Places/Sundesmos.md",
-    "Places/Weft.md",
     "Places/Places.md",
     "Places/Compact.md",
     "Allies/Discordant Fragrance of Gloom.md",
